@@ -1,0 +1,45 @@
+.features{
+    background-color:#D9EFDE;
+
+    width: 100%;
+
+    display: flex;
+    justify-content: space-between;
+    gap: 80px;
+
+    padding: 64px 120px;
+
+    border-radius: 40px;
+    
+}
+
+.features__content{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+
+}
+
+.features__title{
+    font-weight: 400;
+    font-size: 14px;
+
+    line-height: 1.5;
+    letter-spacing: 1px;
+}
+
+.features__description{
+    font-weight: 600;
+    font-size: 38px;
+    line-height: 1.2;
+}
+
+.features__list{
+    display: grid;
+    grid-template-columns:repeat(3, min-content);
+    gap: 80px;
+}
+
+.festures__item{
+
+}
